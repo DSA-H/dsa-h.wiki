@@ -4,4 +4,4 @@
 
 ### Datenmodel (Java)
 
-![](http://oi62.tinypic.com/3481w6c.jpg)
+_[![](http://oi62.tinypic.com/3481w6c.jpg)](http://oi62.tinypic.com/3481w6c.jpg)_

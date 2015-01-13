@@ -9,7 +9,7 @@ normal = 83%
 herausragend = 4%  
 ausergewöhlich = 1%
 
-Außerdem beeinflusst die Qualität den Preis um einen fixen Faktor.
+Außerdem beeinflusst die Qualität den Preis um einen fixen Faktor. Die Preisfaktoren beeinflussen ebenso die Wirtshauspreise.
 
 _Preisfaktoren_  
 mies = 0,5  

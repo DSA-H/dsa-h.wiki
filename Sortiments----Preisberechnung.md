@@ -18,7 +18,7 @@ Seeweg = 20
 ### Sortimentsberechnung
 Für jede Ware in den Warenkategorien der Händlerkategorie des Händlers wird eine Gewichtung berechnet:  
 **Gewichtung = ( 1**  
-**- ( (Genzkosten) / (800-Warentransportfähigkeitssubtrahend )**  ... für jede Grenze am kürzesten Weg  
+**- ( (Grenzkosten) / (800-Warentransportfähigkeitssubtrahend )**  ... für jede Grenze am kürzesten Weg  
 **) x defaultOccurence/100** ... aus Händlerkategorie  
 **x occurence/100** ... aus Ware (Product) 
  

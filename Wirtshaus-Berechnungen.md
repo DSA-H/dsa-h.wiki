@@ -1,7 +1,7 @@
 ### Auslastung 
-Soll ein Zufallswert sein (Anzahl der belegten Betten). Gaußverteilt.
+Ein Zufallswert (Anzahl der belegten Betten). Gaußverteilt.
 
-Zusätzlich zu der Anzahl der Betten und der Auslastung soll die Qualität des Wirtshaus angegeben werden könne (selbe Enum wie bei Waren reicht).
+Zusätzlich zu der Anzahl der Betten und der Auslastung kann die Qualität des Wirtshaus angegeben werden. (selbe Enum wie bei Waren).
 
 ### Preis 
 Wird in Abhängigkeit von Auslastung, Ortsgröße, Qualität sowie einem Zufallsfaktor nach einer Formel berechnet:

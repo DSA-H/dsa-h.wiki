@@ -1,5 +1,5 @@
 ### Gewicht
-Viele Waren die nicht nach Gewicht verkauft werden (also als UnitType nicht Gewicht haben) haben laut DSA-Regelwerk trotzdem ein Gewicht (um z.B. festzustellen wie schwer der Rucksack eines Spielers ist). Dazu stellen wir ein nullable Double Feld in Product zur Verfügung in welchem das Gewicht notiert werden kann. Das Gewicht ist vorläufig nur eine Notiz und wird im Programm nicht weiter verwendet.
+Viele Waren die nicht nach Gewicht verkauft werden (also als UnitType nicht Gewicht haben) haben laut DSA-Regelwerk trotzdem ein Gewicht (um z.B. festzustellen wie schwer der Rucksack eines Spielers ist). Dazu stellen wir ein nullable Double Feld in Product zur Verfügung in welchem das Gewicht notiert werden kann. Das Gewicht ist vorläufig nur eine Notiz und wird vom Programm nicht weiter verarbeitet.
 
 
 ### Unit

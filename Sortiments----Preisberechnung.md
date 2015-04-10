@@ -23,7 +23,7 @@ Für jede Ware in den Warenkategorien der Händlerkategorie des Händlers wird e
 **x occurence/100** ... aus Ware (Product) 
  
 Mit dieser Gewichtung werden dann solange zufällig Waren ausgewählt, bis der Händler keinen Platz mehr hat. Ein Händler hält maximal n Units. Über die defaultOccurence kann man das Verhältnis der Waren die ein Händler hat  einstellen, wobei hier der Standardwert 100 ist.
-Über die occurence kann man die häufigkeit einer Ware an sich festlegen.
+Über die occurence kann man die Häufigkeit einer Ware an sich festlegen.
  
 _Warentransportfähigkeit Subtrahend_  
 normal = 0  
